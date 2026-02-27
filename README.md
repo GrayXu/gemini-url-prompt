@@ -8,6 +8,7 @@ Gemini currently does not natively support passing prompts via the URL (like ?pr
 
 * **URL Parameter Support**: Use ?prompt= or ?q= to send text to Gemini.  
 * **Auto-Focus**: Automatically focuses the input box so you can hit Enter immediately (or review the text).  
+* **Optional Auto Submit**: Add `send=1` to auto-send after prefill.  
 * **Smart Detection**: Works even if Gemini takes a few seconds to load (SPA support).  
 * **Privacy First**: Runs entirely locally. No data is collected or sent to third-party servers.
 
@@ -36,6 +37,17 @@ Simply append ?prompt= followed by your text to the Gemini URL.
 **Alternative parameter:**
 
 [https://gemini.google.com/app?q=Explain quantum computing](https://gemini.google.com/app?q=Explain%20quantum%20computing)
+
+### **Optional Auto Submit**
+
+Use one of these flags to send automatically after filling:
+
+* `send=1`
+* `send=true`
+
+**Example:**
+
+[https://gemini.google.com/app?prompt=Summarize+this+topic&send=1](https://gemini.google.com/app?prompt=Summarize+this+topic&send=1)
 
 ### **Integration Examples**
 
